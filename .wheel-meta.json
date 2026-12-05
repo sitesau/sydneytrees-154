@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1096,
+  "structure": "umbrella",
+  "slug": "sydneytrees-154",
+  "project": "tree-services-sydney-glossary-fd2fa4019333da6b129cfee41ecd4d416",
+  "parent_t1_ref": "sydneytrees-013",
+  "node_role": "buffer",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney glossary",
+  "intended_url": "https://sitesau.github.io/sydneytrees-154/",
+  "tier": "T2",
+  "writeback_nonce": "df59862b7bbe7a72",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/tree-services-sydney-013/",
+      "anchor": "Tree Services Sydney: A Practical Owner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
